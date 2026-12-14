@@ -1,0 +1,2062 @@
+<!DOCTYPE html>
+<html lang="pt-BR" class="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <meta name="description" content="Harmo Store em Dois Irmãos, RS. iPhones seminovos premium com garantia, migração de dados e atendimento personalizado. Fale pelo WhatsApp." />
+  <meta name="theme-color" content="#000000" />
+  <meta name="robots" content="index,follow" />
+  <meta property="og:title" content="Harmo Store | iPhones em Dois Irmãos - RS" />
+  <meta property="og:description" content="iPhones seminovos premium com garantia, migração de dados e atendimento 5 estrelas em Dois Irmãos, RS." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://harmostore.com.br/bio" />
+  <meta property="og:locale" content="pt_BR" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8D%8E%3C/text%3E%3C/svg%3E" />
+  <title>Harmo Store | iPhones em Dois Irmãos - RS</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Montserrat:wght@800;900&display=swap" rel="stylesheet">
+
+  <script>
+    tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          fontFamily: {
+            sans: ['Inter', '-apple-system', 'BlinkMacSystemFont', 'SF Pro Display', 'sans-serif'],
+            brand: ['Montserrat', 'Inter', 'sans-serif'],
+          },
+          colors: {
+            oled: '#000000',
+            card: '#111113',
+            surface: '#1C1C1E',
+            harmo: {
+              gold: '#F5A623',
+              goldBright: '#FFD452',
+              goldDeep: '#C87D0A',
+            }
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    * {
+      -webkit-tap-highlight-color: transparent;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background-color: #030304;
+      color: #F5F5F7;
+      font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    ::-webkit-scrollbar {
+      width: 4px;
+      height: 4px;
+    }
+    ::-webkit-scrollbar-track {
+      background: transparent;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: rgba(255, 255, 255, 0.16);
+      border-radius: 999px;
+    }
+
+    .no-scrollbar::-webkit-scrollbar {
+      display: none;
+    }
+    .no-scrollbar {
+      -ms-overflow-style: none;
+      scrollbar-width: none;
+    }
+
+    /* Glassmorphism Apple Pro Dark */
+    .apple-glass {
+      background: rgba(17, 17, 19, 0.78);
+      backdrop-filter: blur(22px);
+      -webkit-backdrop-filter: blur(22px);
+      border: 1px solid rgba(255, 255, 255, 0.09);
+    }
+
+    .apple-card {
+      background: linear-gradient(165deg, rgba(28, 28, 31, 0.9) 0%, rgba(15, 15, 17, 0.97) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.08);
+      box-shadow: 0 18px 40px -14px rgba(0, 0, 0, 0.85);
+      transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.25s ease;
+    }
+
+    .apple-card:active {
+      transform: scale(0.988);
+    }
+
+    .gold-gradient-text {
+      background: linear-gradient(135deg, #FFF3C4 0%, #FFD452 45%, #F5A623 100%);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+
+    .gold-btn {
+      background: linear-gradient(135deg, #FFD452 0%, #F5A623 55%, #DF8B0C 100%);
+      color: #09090B;
+      box-shadow: 0 10px 28px -5px rgba(245, 166, 35, 0.45), inset 0 1px 1px rgba(255, 255, 255, 0.65);
+      transition: all 0.2s ease;
+    }
+    .gold-btn:hover {
+      filter: brightness(1.05);
+      box-shadow: 0 12px 32px -4px rgba(245, 166, 35, 0.58), inset 0 1px 1px rgba(255, 255, 255, 0.75);
+    }
+    .gold-btn:active {
+      transform: scale(0.975);
+    }
+
+    /* Brilho backlit fiel ao letreiro circular da Harmo Store */
+    .harmo-neon-glow {
+      filter: drop-shadow(0 0 10px rgba(245, 166, 35, 0.42));
+    }
+
+    /* ==============================================================
+       ESTÚDIO 3D FOTORREALISTA - IPHONE 18 PRO MAX / 17 PRO / 16 PRO
+       ============================================================== */
+    .studio-stage {
+      perspective: 1250px;
+      width: 100%;
+      height: 365px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      user-select: none;
+      touch-action: pan-y;
+      cursor: grab;
+    }
+    .studio-stage:active {
+      cursor: grabbing;
+    }
+
+    .ambient-spotlight {
+      position: absolute;
+      width: 250px;
+      height: 250px;
+      border-radius: 50%;
+      filter: blur(65px);
+      opacity: 0.45;
+      transition: background 0.6s ease;
+      pointer-events: none;
+      z-index: 0;
+    }
+
+    .studio-floor-shadow {
+      position: absolute;
+      bottom: 12px;
+      width: 140px;
+      height: 20px;
+      border-radius: 50%;
+      background: radial-gradient(ellipse at center, rgba(0,0,0,0.9) 0%, rgba(0,0,0,0) 75%);
+      filter: blur(6px);
+      pointer-events: none;
+      z-index: 1;
+    }
+
+    .phone-levitation {
+      animation: gentleFloat 5s ease-in-out infinite;
+      transform-style: preserve-3d;
+      z-index: 3;
+    }
+
+    @keyframes gentleFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-6px); }
+    }
+
+    /* Corpo 3D sólido multicamadas */
+    .iphone-chassis-3d {
+      width: 152px;
+      height: 314px;
+      position: relative;
+      transform-style: preserve-3d;
+      will-change: transform;
+
+      --frame-light: #8F4250;
+      --frame-mid: #581F29;
+      --frame-dark: #2B0B11;
+      --back-top: #4B1821;
+      --back-panel: #672733;
+      --back-panel-dark: #3E131B;
+      --lens-ring: #9B5360;
+      --sheen-pos: 50%;
+    }
+
+    /* 15 fatias internas para espessura metálica sólida sem frestas em 90° e 270° */
+    .chassis-layer {
+      position: absolute;
+      inset: 0;
+      border-radius: 29px;
+      background: linear-gradient(
+        90deg,
+        var(--frame-dark) 0%,
+        var(--frame-light) 18%,
+        var(--frame-mid) 50%,
+        var(--frame-light) 82%,
+        var(--frame-dark) 100%
+      );
+      box-shadow: inset 0 0 1.5px rgba(255, 255, 255, 0.25);
+      pointer-events: none;
+    }
+
+    /* Botões físicos laterais em relevo 3D */
+    .side-btn-left-action,
+    .side-btn-left-vol1,
+    .side-btn-left-vol2,
+    .side-btn-right-power,
+    .side-btn-right-cam {
+      position: absolute;
+      background: linear-gradient(180deg, var(--frame-light), var(--frame-dark));
+      border-radius: 2px;
+      transform-style: preserve-3d;
+      pointer-events: none;
+    }
+
+    /* Face Frontal - Tela Super Retina XDR */
+    .face-front {
+      position: absolute;
+      inset: 0;
+      border-radius: 29px;
+      transform: translateZ(8px);
+      background: #050506;
+      padding: 3.5px;
+      box-shadow:
+        inset 0 0 0 1.5px var(--frame-light),
+        inset 0 0 0 3px #040405;
+      backface-visibility: hidden;
+      overflow: hidden;
+    }
+
+    .oled-display-wrap {
+      width: 100%;
+      height: 100%;
+      border-radius: 25.5px;
+      position: relative;
+      overflow: hidden;
+      background: #000;
+    }
+
+    #oledCanvas {
+      width: 100%;
+      height: 100%;
+      display: block;
+    }
+
+    /* Dynamic Island com lente TrueDepth realista */
+    .dynamic-island-pill {
+      position: absolute;
+      top: 8px;
+      left: 50%;
+      transform: translateX(-50%);
+      height: 11px;
+      width: 42px;
+      background: #000000;
+      border-radius: 999px;
+      z-index: 6;
+      display: flex;
+      align-items: center;
+      justify-content: flex-end;
+      padding-right: 4px;
+      box-shadow: 0 0.5px 1px rgba(255,255,255,0.12);
+      transition: width 0.35s ease;
+    }
+    .dynamic-island-pill::before {
+      content: '';
+      position: absolute;
+      left: 7px;
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: #0c0d12;
+    }
+    .dynamic-island-pill::after {
+      content: '';
+      width: 5px;
+      height: 5px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 35%, #3b82f6 0%, #1e1b4b 55%, #040507 100%);
+      box-shadow: inset 0 0 2px rgba(96, 165, 250, 0.7);
+    }
+
+    /* Overlay Lockscreen iOS */
+    .ios-lock-ui {
+      position: absolute;
+      inset: 0;
+      z-index: 5;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: space-between;
+      padding: 25px 10px 9px;
+      pointer-events: none;
+    }
+
+    /* Reflexo especular dinâmico que reage ao ângulo 360° */
+    .dynamic-glass-sheen {
+      position: absolute;
+      inset: -30%;
+      background: linear-gradient(
+        112deg,
+        transparent calc(var(--sheen-pos) - 18%),
+        rgba(255, 255, 255, 0.20) calc(var(--sheen-pos) - 3%),
+        rgba(255, 255, 255, 0.05) calc(var(--sheen-pos) + 4%),
+        transparent calc(var(--sheen-pos) + 18%)
+      );
+      pointer-events: none;
+      z-index: 10;
+    }
+
+    /* Face Traseira Fotorrealista */
+    .face-back {
+      position: absolute;
+      inset: 0;
+      border-radius: 29px;
+      transform: rotateY(180deg) translateZ(8px);
+      background: linear-gradient(160deg, var(--back-top) 0%, var(--back-panel-dark) 100%);
+      box-shadow:
+        inset 0 0 0 1.8px var(--frame-light),
+        inset 0 1px 12px rgba(255, 255, 255, 0.14),
+        inset 0 -10px 22px rgba(0, 0, 0, 0.35);
+      backface-visibility: hidden;
+      overflow: hidden;
+      transition: background 0.45s ease;
+    }
+
+    /* Painel inferior em vidro fosco bicolor (exclusivo das linhas 17 Pro e 18 Pro Max) */
+    .two-tone-glass-panel {
+      position: absolute;
+      left: 8px;
+      right: 8px;
+      top: 98px;
+      bottom: 9px;
+      border-radius: 20px;
+      background: linear-gradient(165deg, var(--back-panel) 0%, var(--back-panel-dark) 100%);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      box-shadow: inset 0 1px 1px rgba(255, 255, 255, 0.18), 0 2px 8px rgba(0, 0, 0, 0.18);
+      transition: all 0.4s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    /* BARRA / PLATÔ DE CÂMERAS (Alterna entre Barra Larga Full-Width 17/18 e Quadrado 16 Pro) */
+    .camera-island {
+      position: absolute;
+      top: 9px;
+      left: 8px;
+      height: 82px;
+      border-radius: 20px;
+      background: linear-gradient(145deg, rgba(255,255,255,0.16) 0%, rgba(0,0,0,0.28) 100%);
+      background-color: var(--back-top);
+      border: 1.2px solid rgba(255, 255, 255, 0.28);
+      box-shadow:
+        0 8px 18px rgba(0, 0, 0, 0.42),
+        inset 0 1px 1.5px rgba(255, 255, 255, 0.38);
+      transition: width 0.42s cubic-bezier(0.22, 1, 0.36, 1), border-radius 0.4s ease, background-color 0.45s ease;
+      z-index: 4;
+    }
+
+    .camera-island.wide-bar {
+      width: calc(100% - 16px); /* Barra horizontal de ponta a ponta (iPhone 17 Pro e 18 Pro Max) */
+    }
+
+    .camera-island.square-bump {
+      width: 78px; /* Quadrado clássico arredondado (iPhone 16 Pro) */
+      height: 80px;
+      border-radius: 19px;
+    }
+
+    /* LENTES ÓPTICAS DE CRISTAL DE SAFIRA MULTICAMADAS */
+    .sapphire-lens {
+      position: absolute;
+      width: 29px;
+      height: 29px;
+      border-radius: 50%;
+      padding: 2.2px;
+      background: conic-gradient(
+        from 40deg,
+        var(--frame-light),
+        #ffffff 18%,
+        var(--frame-dark) 42%,
+        var(--lens-ring) 68%,
+        #ffffff 85%,
+        var(--frame-light)
+      );
+      box-shadow:
+        0 3px 7px rgba(0, 0, 0, 0.65),
+        0 0 0 1px rgba(0, 0, 0, 0.35);
+    }
+
+    .sapphire-lens-inner {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      background:
+        radial-gradient(circle at 34% 30%, rgba(96, 165, 250, 0.55) 0%, transparent 26%),
+        radial-gradient(circle at 68% 70%, rgba(167, 139, 250, 0.38) 0%, transparent 32%),
+        radial-gradient(circle at 50% 50%, #161d2b 0%, #07090e 48%, #000000 72%, #1e2430 88%, #050608 100%);
+      box-shadow: inset 0 0 4px rgba(0, 0, 0, 0.95);
+      position: relative;
+    }
+
+    /* Pupila óptica central da câmera */
+    .sapphire-lens-inner::after {
+      content: '';
+      position: absolute;
+      inset: 31%;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 35%, #38bdf8 0%, #090d16 60%, #000 100%);
+      border: 0.5px solid rgba(255, 255, 255, 0.18);
+    }
+
+    .pos-lens-top-left { top: 7px; left: 7px; }
+    .pos-lens-bot-left { bottom: 7px; left: 7px; }
+    .pos-lens-mid-right { top: 25px; left: 40px; }
+
+    /* Flash True Tone & LiDAR (Deslocam para a extrema direita na barra larga do 17 Pro e 18 Pro Max) */
+    .truetone-flash-unit {
+      position: absolute;
+      top: 11px;
+      right: 11px;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: radial-gradient(circle, #ffffff 15%, #fef08a 58%, #ca8a04 100%);
+      border: 1px solid rgba(255, 255, 255, 0.5);
+      box-shadow: 0 1px 4px rgba(0, 0, 0, 0.5);
+      transition: right 0.4s ease;
+    }
+
+    .mic-pinhole {
+      position: absolute;
+      top: 38px;
+      right: 14px;
+      width: 3.5px;
+      height: 3.5px;
+      border-radius: 50%;
+      background: #09090b;
+      box-shadow: inset 0 0.5px 1px rgba(0,0,0,0.9);
+    }
+
+    .lidar-sensor-unit {
+      position: absolute;
+      bottom: 11px;
+      right: 11px;
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 35%, #3f3f46 0%, #18181b 65%, #09090b 100%);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      box-shadow: inset 0 1px 2px rgba(0,0,0,0.8);
+      transition: right 0.4s ease;
+    }
+
+    /* Logo Apple Espelhada Traseira */
+    .rear-apple-logo {
+      position: absolute;
+      top: 56%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 26px;
+      height: 26px;
+      color: rgba(255, 255, 255, 0.62);
+      filter: drop-shadow(0 1px 2px rgba(0,0,0,0.28));
+      z-index: 3;
+      transition: top 0.4s ease;
+    }
+
+    /* Estilização customizada do Slider 360° */
+    input[type="range"].slider-360 {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 100%;
+      height: 5px;
+      background: rgba(255, 255, 255, 0.12);
+      border-radius: 999px;
+      outline: none;
+    }
+    input[type="range"].slider-360::-webkit-slider-thumb {
+      -webkit-appearance: none;
+      appearance: none;
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #FFD452, #F5A623);
+      border: 2px solid #000;
+      box-shadow: 0 0 12px rgba(245, 166, 35, 0.7);
+      cursor: pointer;
+    }
+    input[type="range"].slider-360::-moz-range-thumb {
+      width: 20px;
+      height: 20px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #FFD452, #F5A623);
+      border: 2px solid #000;
+      box-shadow: 0 0 12px rgba(245, 166, 35, 0.7);
+      cursor: pointer;
+    }
+
+    @keyframes pulseOnline {
+      0%, 100% { transform: scale(1); opacity: 1; }
+      50% { transform: scale(1.55); opacity: 0.35; }
+    }
+    .online-ping {
+      animation: pulseOnline 2s infinite;
+    }
+  </style>
+</head>
+
+<body class="min-h-screen flex flex-col items-center justify-start selection:bg-harmo-gold selection:text-black">
+
+  <!-- Glow Ambiente Desktop -->
+  <div class="fixed inset-0 pointer-events-none hidden sm:block overflow-hidden">
+    <div class="absolute -top-36 left-1/2 -translate-x-1/2 w-[680px] h-[380px] rounded-full bg-harmo-gold/10 blur-[140px]"></div>
+  </div>
+
+  <!-- =========================================================
+       CONTAINER MOBILE-FIRST (harmostore.com.br/bio)
+       ========================================================= -->
+  <main class="w-full max-w-[445px] bg-oled sm:rounded-[40px] sm:my-4 sm:border sm:border-white/10 sm:shadow-[0_30px_100px_rgba(0,0,0,0.98)] relative overflow-hidden pb-28">
+
+    <!-- 1. HEADER FIXO GLASSMORPHISM COM LOGO OFICIAL HARMO STORE RECRIADA EM SVG -->
+    <header class="sticky top-0 z-30 apple-glass px-4 py-3 border-b border-white/[0.08]">
+      <div class="flex items-center justify-between gap-2">
+        <!-- Logo Circular Harmo Store Fiel (SVG Vetorial) + Status Dois Irmãos -->
+        <div class="flex items-center gap-3">
+          <div class="w-11 h-11 shrink-0 harmo-neon-glow">
+            <svg viewBox="0 0 120 120" class="w-full h-full" xmlns="http://www.w3.org/2000/svg" aria-label="Logo Harmo Store">
+              <defs>
+                <linearGradient id="harmoGoldRing" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#FFE17D"/>
+                  <stop offset="50%" stop-color="#F5A623"/>
+                  <stop offset="100%" stop-color="#C97B09"/>
+                </linearGradient>
+                <radialGradient id="harmoDarkCore" cx="50%" cy="45%" r="55%">
+                  <stop offset="0%" stop-color="#1A1A1E"/>
+                  <stop offset="100%" stop-color="#09090B"/>
+                </radialGradient>
+              </defs>
+              <!-- Base Circular Escura -->
+              <circle cx="60" cy="60" r="57" fill="url(#harmoDarkCore)" />
+              <!-- Anel Externo Espesso Dourado/Âmbar Iluminado -->
+              <circle cx="60" cy="60" r="52.5" fill="none" stroke="url(#harmoGoldRing)" stroke-width="6.5" />
+              <!-- Filete Interno Sutil -->
+              <circle cx="60" cy="60" r="46" fill="none" stroke="#F5A623" stroke-opacity="0.28" stroke-width="1" />
+              <!-- Tipografia Geométrica Empilhada Oficial: HARMO / STORE -->
+              <text x="60" y="61" text-anchor="middle" fill="url(#harmoGoldRing)" font-family="Montserrat, Inter, sans-serif" font-weight="900" font-size="19.5" letter-spacing="0.6">HARMO</text>
+              <text x="60" y="77" text-anchor="middle" fill="#F7B733" font-family="Montserrat, Inter, sans-serif" font-weight="800" font-size="11.5" letter-spacing="2.8">STORE</text>
+            </svg>
+          </div>
+
+          <div class="text-left leading-tight">
+            <div class="flex items-center gap-1.5">
+              <span class="text-xs font-extrabold tracking-wider text-white">harmostore.com.br<span class="text-harmo-gold">/bio</span></span>
+            </div>
+            <div class="flex items-center gap-1.5 text-[11px] text-zinc-400 mt-0.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 online-ping"></span>
+              <span>Dois Irmãos, RS • <strong class="text-emerald-400 font-semibold">Online</strong></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Botão Copiar Link da Bio -->
+        <button onclick="copyBioUrl()" class="px-2.5 py-2 rounded-xl bg-white/[0.06] hover:bg-white/[0.12] border border-white/10 text-[11px] font-semibold text-zinc-200 flex items-center gap-1.5 transition active:scale-95" title="Copiar link da bio">
+          <svg class="w-3.5 h-3.5 text-harmo-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1" />
+          </svg>
+          <span>Copiar</span>
+        </button>
+      </div>
+    </header>
+
+    <!-- FAIXA DE AUTORIDADE: 5,0 ESTRELAS • 669 AVALIAÇÕES REAIS NO GOOGLE -->
+    <div class="px-4 pt-3.5 flex justify-center">
+      <a href="#google-reviews" class="w-full rounded-2xl bg-gradient-to-r from-zinc-900/95 via-zinc-900/80 to-zinc-900/95 border border-harmo-gold/30 px-3.5 py-2 flex items-center justify-between hover:border-harmo-gold/60 transition group">
+        <div class="flex items-center gap-2">
+          <div class="flex items-center justify-center w-6 h-6 rounded-full bg-white text-[13px] font-black shrink-0">
+            <span class="bg-gradient-to-br from-blue-500 via-red-500 to-yellow-500 bg-clip-text text-transparent">G</span>
+          </div>
+          <div class="text-left">
+            <div class="flex items-center gap-1.5">
+              <span class="text-xs font-extrabold text-white">5,0</span>
+              <span class="text-harmo-gold text-xs tracking-tight">★★★★★</span>
+              <span class="text-[11px] font-semibold text-zinc-200">669 avaliações no Google</span>
+            </div>
+            <p class="text-[10px] text-zinc-400">Loja 5 estrelas em Dois Irmãos, Rio Grande do Sul</p>
+          </div>
+        </div>
+        <span class="text-[11px] text-harmo-gold font-semibold group-hover:translate-x-0.5 transition">Ver →</span>
+      </a>
+    </div>
+
+    <!-- =========================================================
+         2. VITRINE HERO 360° FOTORREALISTA (18 PRO MAX / 17 PRO / 16 PRO)
+         ========================================================= -->
+    <section class="px-4 pt-4 pb-5 flex flex-col items-center text-center relative">
+
+      <!-- Abas de Geração Estilo Apple Store -->
+      <div class="w-full bg-zinc-900/95 p-1 rounded-2xl border border-white/[0.08] grid grid-cols-3 gap-1 mb-3.5 z-10">
+        <button onclick="switchGeneration('18promax')" id="tab-18promax" class="gen-tab py-2 px-2 rounded-xl text-[11px] font-bold bg-white text-black shadow transition flex items-center justify-center gap-1">
+          <span>iPhone 18 Pro</span>
+          <span class="px-1.5 py-0.2 rounded-full bg-harmo-gold text-[8px] font-black text-black uppercase">Novo</span>
+        </button>
+        <button onclick="switchGeneration('17pro')" id="tab-17pro" class="gen-tab py-2 px-2 rounded-xl text-[11px] font-semibold text-zinc-400 hover:text-white transition">
+          iPhone 17 Pro
+        </button>
+        <button onclick="switchGeneration('16pro')" id="tab-16pro" class="gen-tab py-2 px-2 rounded-xl text-[11px] font-semibold text-zinc-400 hover:text-white transition">
+          iPhone 16 Pro
+        </button>
+      </div>
+
+      <!-- Título & Tagline Dinâmicos -->
+      <div class="space-y-1 z-10">
+        <div id="heroEyebrow" class="text-[10px] font-bold uppercase tracking-[0.22em] text-harmo-gold">
+          LANÇAMENTO • TITANIUM & CERAMIC SHIELD
+        </div>
+        <h1 id="heroTitle" class="text-2xl font-extrabold tracking-tight text-white leading-tight">
+          iPhone 18 Pro Max
+        </h1>
+        <p id="heroSubtitle" class="text-xs text-zinc-400 max-w-[330px] mx-auto">
+          Novo acabamento Bordô profundo e barra óptica Pro de ponta a ponta. Gire em 360° abaixo.
+        </p>
+      </div>
+
+      <!-- PALCO ESTÚDIO 360° INTERATIVO -->
+      <div id="studioStage" class="studio-stage my-1">
+        <!-- Spotlight colorido reativo à cor do iPhone -->
+        <div id="ambientSpotlight" class="ambient-spotlight" style="background: radial-gradient(circle, #9E2B3E 0%, #3F0E17 68%, transparent 100%);"></div>
+        <div class="studio-floor-shadow"></div>
+
+        <!-- Pílula Indicadora do Ângulo em Tempo Real + Auto-Spin -->
+        <div class="absolute top-2.5 left-1 right-1 flex items-center justify-between z-20 pointer-events-none">
+          <span id="angleReadout" class="px-2.5 py-1 rounded-full bg-zinc-900/85 border border-white/10 text-[10px] font-mono text-zinc-300 backdrop-blur-md">
+            360° • 145°
+          </span>
+          <button onclick="toggleAutoSpin()" id="autoSpinBtn" class="pointer-events-auto flex items-center gap-1.5 px-3 py-1 rounded-full bg-zinc-900/90 border border-harmo-gold/40 text-[10px] font-semibold text-harmo-gold hover:bg-zinc-800 backdrop-blur-md transition active:scale-95">
+            <span id="autoSpinDot" class="w-1.5 h-1.5 rounded-full bg-harmo-gold animate-pulse"></span>
+            <span id="autoSpinLabel">Girando 360°</span>
+          </button>
+        </div>
+
+        <!-- CHASSI 3D MULTICAMADAS DO IPHONE -->
+        <div class="phone-levitation">
+          <div id="iphoneChassis" class="iphone-chassis-3d">
+            <!-- 15 camadas sólidas de Z = -7px a +7px -->
+            <div class="chassis-layer" style="transform: translateZ(-7px);"></div>
+            <div class="chassis-layer" style="transform: translateZ(-6px);"></div>
+            <div class="chassis-layer" style="transform: translateZ(-5px);"></div>
+            <div class="chassis-layer" style="transform: translateZ(-4px);"></div>
+            <div class="chassis-layer" style="transform: translateZ(-3px);"></div>
+            <div class="chassis-layer" style="transform: translateZ(-2px);"></div>
+            <div class="chassis-layer" style="transform: translateZ(-1px);"></div>
+            <div class="chassis-layer" style="transform: translateZ(0px);"></div>
+            <div class="chassis-layer" style="transform: translateZ(1px);"></div>
+            <div class="chassis-layer" style="transform: translateZ(2px);"></div>
+            <div class="chassis-layer" style="transform: translateZ(3px);"></div>
+            <div class="chassis-layer" style="transform: translateZ(4px);"></div>
+            <div class="chassis-layer" style="transform: translateZ(5px);"></div>
+            <div class="chassis-layer" style="transform: translateZ(6px);"></div>
+            <div class="chassis-layer" style="transform: translateZ(7px);"></div>
+
+            <!-- Botões Laterais Metálicos (Volume, Action Button, Power e Camera Control) -->
+            <div class="side-btn-left-action" style="left:-1.6px; top:58px; width:2px; height:12px; transform: translateZ(0px);"></div>
+            <div class="side-btn-left-vol1" style="left:-1.6px; top:80px; width:2px; height:22px; transform: translateZ(0px);"></div>
+            <div class="side-btn-left-vol2" style="left:-1.6px; top:108px; width:2px; height:22px; transform: translateZ(0px);"></div>
+            <div class="side-btn-right-power" style="right:-1.6px; top:88px; width:2px; height:32px; transform: translateZ(0px);"></div>
+            <div class="side-btn-right-cam" style="right:-1.4px; top:196px; width:1.8px; height:20px; transform: translateZ(0px); opacity:0.85;"></div>
+
+            <!-- FACE FRONTAL: DISPLAY OLED RENDERIZADO EM ALTA DEFINIÇÃO NO CANVAS -->
+            <div class="face-front">
+              <div class="oled-display-wrap">
+                <div id="dynamicIsland" class="dynamic-island-pill"></div>
+                <canvas id="oledCanvas" width="304" height="628"></canvas>
+
+                <!-- Interface iOS Lockscreen Limpa -->
+                <div class="ios-lock-ui">
+                  <div class="text-center mt-0.5">
+                    <div class="text-[8.5px] font-semibold tracking-wide text-white/80">Seg, 14 de Dez</div>
+                    <div class="text-[34px] font-bold tracking-tight text-white/95 leading-none mt-0.5 drop-shadow">09:41</div>
+                  </div>
+                  <div class="w-full flex flex-col items-center gap-1.5">
+                    <span id="oledBottomPill" class="text-[8px] font-semibold px-2.5 py-0.5 rounded-full bg-black/55 backdrop-blur-md text-white/90 border border-white/15">
+                      Harmo Store • Pronta Entrega
+                    </span>
+                    <div class="w-12 h-1 rounded-full bg-white/85"></div>
+                  </div>
+                </div>
+
+                <div class="dynamic-glass-sheen"></div>
+              </div>
+            </div>
+
+            <!-- FACE TRASEIRA: PLATÔ DE CÂMERAS DINÂMICO (BARRA LARGA 17/18 OU QUADRADO 16 PRO) -->
+            <div class="face-back">
+              <!-- Painel inferior em vidro fosco bicolor (visível nas linhas 17 Pro e 18 Pro Max) -->
+              <div id="twoTonePanel" class="two-tone-glass-panel"></div>
+
+              <!-- Platô de Câmeras (Wide Bar para 18 Pro Max / 17 Pro | Square Bump para 16 Pro) -->
+              <div id="cameraIsland" class="camera-island wide-bar">
+                <!-- 3 Lentes de Safira Pro em Triângulo -->
+                <div class="sapphire-lens pos-lens-top-left"><div class="sapphire-lens-inner"></div></div>
+                <div class="sapphire-lens pos-lens-bot-left"><div class="sapphire-lens-inner"></div></div>
+                <div class="sapphire-lens pos-lens-mid-right"><div class="sapphire-lens-inner"></div></div>
+
+                <!-- Flash True Tone, Microfone e Scanner LiDAR (na extrema direita na barra larga) -->
+                <div class="truetone-flash-unit"></div>
+                <div class="mic-pinhole"></div>
+                <div class="lidar-sensor-unit"></div>
+              </div>
+
+              <!-- Maçã Espelhada Centralizada -->
+              <svg id="rearAppleLogo" class="rear-apple-logo" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.67-.81 1.12-1.94 1-3.07-.96.04-2.13.64-2.82 1.45-.61.7-.15 1.86-1.01 2.96 1.07.08 2.16-.53 2.83-1.34z"/>
+              </svg>
+
+              <div class="dynamic-glass-sheen"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- CONTROLES DE INSPEÇÃO 360° COMPLETOS (BOTÕES RÁPIDOS + SLIDER 0° A 360°) -->
+      <div class="w-full bg-zinc-900/80 border border-white/[0.08] rounded-2xl p-3 mt-1 space-y-2.5 z-10">
+        <div class="flex items-center justify-between gap-1.5">
+          <span class="text-[10px] font-semibold uppercase tracking-wider text-zinc-400">Ângulo 360°</span>
+          <div class="flex items-center gap-1">
+            <button onclick="snapToAngle(0)" class="px-2.5 py-1 rounded-lg bg-white/[0.06] hover:bg-white/[0.14] text-[10px] font-semibold text-zinc-200 transition">
+              Tela
+            </button>
+            <button onclick="snapToAngle(140)" class="px-2.5 py-1 rounded-lg bg-white/[0.06] hover:bg-white/[0.14] text-[10px] font-semibold text-zinc-200 transition">
+              Perfil 45°
+            </button>
+            <button onclick="snapToAngle(180)" class="px-2.5 py-1 rounded-lg bg-white/[0.06] hover:bg-white/[0.14] text-[10px] font-semibold text-harmo-gold border border-harmo-gold/30 transition">
+              Câmeras
+            </button>
+          </div>
+        </div>
+
+        <div class="flex items-center gap-2.5">
+          <span class="text-[10px] text-zinc-500 font-mono">0°</span>
+          <input id="slider360" type="range" min="0" max="360" value="155" class="slider-360" oninput="onSliderRotate(this.value)" />
+          <span class="text-[10px] text-zinc-500 font-mono">360°</span>
+        </div>
+      </div>
+
+      <!-- SELETOR DE ACABAMENTOS OFICIAIS DA GERAÇÃO SELECIONADA -->
+      <div class="flex flex-col items-center gap-2 mt-4 z-10">
+        <span id="activeColorLabel" class="text-xs font-medium text-zinc-300">
+          Acabamento — <strong class="text-white">Bordô</strong>
+        </span>
+        <div id="colorSwatchesContainer" class="flex items-center gap-3.5 bg-zinc-900/90 px-4 py-2.5 rounded-full border border-white/[0.09]">
+          <!-- Renderizado via JS conforme geração (18 Pro Max / 17 Pro / 16 Pro) -->
+        </div>
+      </div>
+
+      <!-- CTA PRINCIPAL CONECTADO AO MODELO + COR -->
+      <div class="w-full mt-5 space-y-2">
+        <button onclick="quoteCurrentHeroPhone()" class="gold-btn w-full py-3.5 px-5 rounded-2xl font-extrabold text-[13px] flex items-center justify-center gap-2">
+          <svg class="w-4 h-4 shrink-0" fill="currentColor" viewBox="0 0 24 24">
+            <path d="M12.031 6.172c-3.181 0-5.767 2.586-5.768 5.766-.001 1.298.38 2.27 1.019 3.287l-.582 2.128 2.182-.573c.978.58 1.911.928 3.145.929 3.178 0 5.767-2.587 5.768-5.766.001-3.187-2.575-5.77-5.764-5.771zm3.392 8.244c-.144.405-.837.774-1.17.824-.299.045-.677.063-1.092-.069-.252-.08-.575-.187-.988-.365-1.739-.751-2.874-2.502-2.961-2.617-.087-.116-.708-.94-.708-1.793s.448-1.273.607-1.446c.159-.173.346-.217.462-.217l.332.006c.106.005.249-.04.39.298.144.347.491 1.2.534 1.287.043.087.072.188.014.304-.058.116-.087.188-.173.289l-.26.304c-.087.086-.177.18-.076.354.101.174.449.741.964 1.201.662.591 1.221.774 1.394.86s.274.072.376-.043c.101-.116.433-.506.549-.68.116-.173.231-.145.39-.087s1.011.477 1.184.564.289.13.332.202c.045.072.045.419-.1.824z"/>
+          </svg>
+          <span id="heroCtaText">Consultar iPhone 18 Pro Max • Bordô</span>
+        </button>
+        <p class="text-[11px] text-zinc-400">
+          Aceitamos seu usado na troca • Parcelamento em até 18x • Migração de dados inclusa
+        </p>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         3. CARROSSEL REAL DE PROVA SOCIAL: 5,0 ★ (669 AVALIAÇÕES NO GOOGLE)
+         ========================================================= -->
+    <section id="google-reviews" class="py-5 border-t border-white/[0.06]">
+      <div class="px-4 flex items-end justify-between mb-3.5">
+        <div>
+          <div class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-harmo-gold/15 border border-harmo-gold/30 text-[10px] font-bold text-harmo-gold mb-1.5">
+            <span>★ NOTA MÁXIMA 5,0 NO GOOGLE</span>
+          </div>
+          <h2 class="text-lg font-extrabold text-white tracking-tight leading-snug">
+            669 avaliações reais.<br/>Confiança absoluta no RS.
+          </h2>
+        </div>
+
+        <!-- Setas de Navegação do Carrossel -->
+        <div class="flex items-center gap-1.5">
+          <button onclick="scrollReviews(-1)" aria-label="Avaliação anterior" class="w-8 h-8 rounded-full bg-zinc-900 border border-white/10 text-zinc-300 hover:text-white hover:border-harmo-gold/50 flex items-center justify-center transition active:scale-90">
+            ←
+          </button>
+          <button onclick="scrollReviews(1)" aria-label="Próxima avaliação" class="w-8 h-8 rounded-full bg-zinc-900 border border-white/10 text-zinc-300 hover:text-white hover:border-harmo-gold/50 flex items-center justify-center transition active:scale-90">
+            →
+          </button>
+        </div>
+      </div>
+
+      <!-- Track Touch/Swipe com as 9 Avaliações Reais Anexadas -->
+      <div id="reviewsTrack" class="flex gap-3 overflow-x-auto no-scrollbar px-4 pb-3 snap-x snap-mandatory">
+        <!-- Cards injetados via JS fielmente com os 9 clientes reais -->
+      </div>
+
+      <!-- Indicadores de página do carrossel -->
+      <div id="reviewDots" class="flex items-center justify-center gap-1.5 mt-1"></div>
+    </section>
+
+    <!-- =========================================================
+         4. BENTO GRID DE VITRINES & DIFERENCIAIS REAIS HARMO STORE
+         ========================================================= -->
+    <section class="px-4 py-4 space-y-3 border-t border-white/[0.06]">
+      <div class="flex items-center justify-between">
+        <h3 class="text-xs font-bold uppercase tracking-widest text-zinc-400">Atalhos & Diferenciais</h3>
+        <span class="text-[11px] text-harmo-gold font-semibold">Estoque Atualizado</span>
+      </div>
+
+      <!-- Card 1 (Full Width): Tabela Apple Completa -->
+      <div onclick="openCatalog('apple')" class="apple-card rounded-3xl p-5 cursor-pointer relative overflow-hidden group hover:border-harmo-gold/45">
+        <div class="absolute -right-8 -top-8 w-36 h-36 rounded-full bg-harmo-gold/10 blur-2xl pointer-events-none"></div>
+        <div class="flex items-start justify-between gap-3 relative z-10">
+          <div class="space-y-1.5">
+            <span class="inline-flex items-center gap-1 px-2.5 py-0.5 rounded-full bg-white/10 text-[10px] font-semibold text-white">
+               Linha Apple Oficial
+            </span>
+            <h4 class="text-base font-extrabold text-white">Tabela Apple Completa</h4>
+            <p class="text-xs text-zinc-400 leading-relaxed">
+              Do iPhone 14 Seminovo VIP até os novos <strong class="text-zinc-200">iPhone 16 Pro, 17 Pro e 18 Pro Max</strong>, além de Apple Watch e MacBooks.
+            </p>
+          </div>
+          <span class="w-9 h-9 rounded-full bg-harmo-gold/15 border border-harmo-gold/35 text-harmo-gold flex items-center justify-center shrink-0 font-bold group-hover:bg-harmo-gold group-hover:text-black transition">
+            →
+          </span>
+        </div>
+      </div>
+
+      <!-- Grid 2 Colunas: Linha Xiaomi (Redmi Note 15) + Acessórios & Roleta de Brindes -->
+      <div class="grid grid-cols-2 gap-3">
+        <!-- Xiaomi Oficial -->
+        <div onclick="openCatalog('xiaomi')" class="apple-card rounded-3xl p-4 cursor-pointer flex flex-col justify-between hover:border-orange-400/45 group min-h-[158px]">
+          <div>
+            <div class="w-9 h-9 rounded-2xl bg-orange-500/15 border border-orange-500/35 flex items-center justify-center text-orange-400 font-black text-xs mb-2.5">
+              MI
+            </div>
+            <h4 class="text-sm font-extrabold text-white">Linha Xiaomi</h4>
+            <p class="text-[11px] text-zinc-400 mt-1 leading-snug">
+              Linha <strong class="text-zinc-200">Redmi Note 15</strong>, Poco 5G e modelos campeões com garantia.
+            </p>
+          </div>
+          <div class="mt-3 flex items-center justify-between text-[11px] font-semibold text-orange-300">
+            <span>Ver tabela</span>
+            <span class="group-hover:translate-x-0.5 transition">→</span>
+          </div>
+        </div>
+
+        <!-- Acessórios & Roleta de Brindes -->
+        <div onclick="openCatalog('acessorios')" class="apple-card rounded-3xl p-4 cursor-pointer flex flex-col justify-between hover:border-harmo-gold/45 group min-h-[158px]">
+          <div>
+            <div class="w-9 h-9 rounded-2xl bg-harmo-gold/15 border border-harmo-gold/35 flex items-center justify-center text-harmo-gold mb-2.5 text-base">
+              🎁
+            </div>
+            <h4 class="text-sm font-extrabold text-white">Acessórios & Roleta</h4>
+            <p class="text-[11px] text-zinc-400 mt-1 leading-snug">
+              Fontes 20W, MagSafe, películas e <strong class="text-zinc-200">Roleta de Brindes</strong> na compra!
+            </p>
+          </div>
+          <div class="mt-3 flex items-center justify-between text-[11px] font-semibold text-harmo-gold">
+            <span>Conferir</span>
+            <span class="group-hover:translate-x-0.5 transition">→</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Card Diferencial Real Elogiado nos Reviews: Migração Completa de Dados -->
+      <div onclick="openWhatsAppPreview('Olá equipe Harmo Store! Vim pelo link da bio e quero saber mais sobre a compra com migração completa dos meus dados para o aparelho novo.')" class="apple-card rounded-3xl p-4 cursor-pointer flex items-center gap-3.5 hover:border-emerald-400/40">
+        <div class="w-11 h-11 rounded-2xl bg-emerald-500/15 border border-emerald-500/30 text-emerald-400 flex items-center justify-center shrink-0">
+          <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" />
+          </svg>
+        </div>
+        <div class="flex-1 text-left">
+          <div class="flex items-center gap-1.5">
+            <h4 class="text-xs font-extrabold text-white">Migração Completa de Dados na Hora</h4>
+          </div>
+          <p class="text-[11px] text-zinc-400 mt-0.5 leading-snug">
+            O Diego e os guris transferem suas fotos, WhatsApp e bancos do antigo pro novo com total paciência.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         5. SIMULADOR INTERATIVO "SEU USADO NA TROCA"
+         ========================================================= -->
+    <section id="simulador-troca" class="px-4 py-4">
+      <div class="apple-card rounded-3xl p-5 border-harmo-gold/30 relative overflow-hidden">
+        <div class="absolute -top-14 -right-14 w-40 h-40 rounded-full bg-harmo-gold/10 blur-3xl pointer-events-none"></div>
+
+        <span class="inline-block px-2.5 py-0.5 rounded-full bg-harmo-gold/15 border border-harmo-gold/35 text-harmo-gold text-[10px] font-bold uppercase tracking-wider mb-2">
+          Upgrade Harmo #NextLevel
+        </span>
+        <h3 class="text-base font-extrabold text-white">Simule seu Usado na Troca</h3>
+        <p class="text-xs text-zinc-400 mt-0.5 mb-4">
+          Use seu aparelho atual como entrada e receba uma avaliação rápida dos nossos especialistas.
+        </p>
+
+        <div class="space-y-3">
+          <!-- Aparelho Desejado -->
+          <div>
+            <label class="text-[11px] text-zinc-300 font-semibold block mb-1">Qual modelo você deseja pegar?</label>
+            <select id="desiredModel" class="w-full bg-zinc-900 border border-white/10 rounded-xl px-3.5 py-2.5 text-xs text-white focus:outline-none focus:border-harmo-gold">
+              <option value="iPhone 18 Pro Max" selected>iPhone 18 Pro Max (Lançamento)</option>
+              <option value="iPhone 18 Pro">iPhone 18 Pro</option>
+              <option value="iPhone 17 Pro Max">iPhone 17 Pro Max</option>
+              <option value="iPhone 17 Pro">iPhone 17 Pro</option>
+              <option value="iPhone 16 Pro / 16 Pro Max">iPhone 16 Pro / 16 Pro Max</option>
+              <option value="iPhone 15 / 14 Seminovo VIP">iPhone 15 ou 14 (Seminovo VIP)</option>
+              <option value="Linha Xiaomi Redmi Note 15 / Poco">Linha Xiaomi (Redmi Note 15 / Poco)</option>
+            </select>
+          </div>
+
+          <!-- Aparelho Atual na Troca -->
+          <div>
+            <label class="text-[11px] text-zinc-300 font-semibold block mb-1">Qual é o seu aparelho atual?</label>
+            <select id="currentTradePhone" class="w-full bg-zinc-900 border border-white/10 rounded-xl px-3.5 py-2.5 text-xs text-white focus:outline-none focus:border-harmo-gold">
+              <option value="iPhone 16 / 16 Pro / 16 Pro Max">Série iPhone 16 (16 / Pro / Pro Max)</option>
+              <option value="iPhone 15 / 15 Pro / 15 Pro Max" selected>Série iPhone 15 (15 / Pro / Pro Max)</option>
+              <option value="iPhone 14 / 14 Pro / 14 Pro Max">Série iPhone 14 (14 / Pro / Pro Max)</option>
+              <option value="iPhone 13 / 13 Pro / 13 Pro Max">Série iPhone 13 (13 / Pro / Pro Max)</option>
+              <option value="iPhone 12 / 11 ou outro modelo">iPhone 12, 11 ou outro smartphone</option>
+            </select>
+          </div>
+
+          <!-- Capacidade & Saúde da Bateria -->
+          <div class="space-y-2.5">
+            <div>
+              <label class="text-[11px] text-zinc-300 font-semibold block mb-1">Capacidade do seu usado</label>
+              <div class="grid grid-cols-4 gap-1.5 bg-zinc-900 p-1 rounded-xl border border-white/10">
+                <button type="button" onclick="selectStorage('128GB', this)" class="trade-cap-btn py-1.5 rounded-lg text-[11px] font-bold bg-white text-black">128GB</button>
+                <button type="button" onclick="selectStorage('256GB', this)" class="trade-cap-btn py-1.5 rounded-lg text-[11px] font-medium text-zinc-400">256GB</button>
+                <button type="button" onclick="selectStorage('512GB', this)" class="trade-cap-btn py-1.5 rounded-lg text-[11px] font-medium text-zinc-400">512GB</button>
+                <button type="button" onclick="selectStorage('1TB', this)" class="trade-cap-btn py-1.5 rounded-lg text-[11px] font-medium text-zinc-400">1TB</button>
+              </div>
+            </div>
+
+            <div>
+              <label class="text-[11px] text-zinc-300 font-semibold block mb-1">Saúde da bateria</label>
+              <div class="grid grid-cols-3 gap-1.5 bg-zinc-900 p-1 rounded-xl border border-white/10">
+                <button type="button" onclick="selectBattery('90% a 100%', this)" class="trade-bat-btn py-1.5 rounded-lg text-[11px] font-medium text-zinc-400">90%+</button>
+                <button type="button" onclick="selectBattery('85% a 89%', this)" class="trade-bat-btn py-1.5 rounded-lg text-[11px] font-bold bg-white text-black">85%–89%</button>
+                <button type="button" onclick="selectBattery('Abaixo de 85%', this)" class="trade-bat-btn py-1.5 rounded-lg text-[11px] font-medium text-zinc-400">-85%</button>
+              </div>
+            </div>
+          </div>
+
+          <button onclick="submitTradeIn()" class="gold-btn w-full mt-2 py-3.5 px-4 rounded-xl font-extrabold text-xs flex items-center justify-center gap-2">
+            <span>Receber Avaliação no WhatsApp</span>
+            <span>→</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         6. LOJA FÍSICA EM DOIS IRMÃOS - RS + SACOLA PREMIUM COM LOGO HARMO
+         ========================================================= -->
+    <section class="px-4 pt-2 pb-6">
+      <div class="apple-card rounded-3xl p-5 overflow-hidden relative">
+        <div class="flex items-center gap-4">
+          <!-- Ilustração Fotorrealista Vetorial da Sacola Boutique Azul-Marinho/Preta com Alça Laranja/Dourada e Logo Harmo -->
+          <div class="w-24 h-28 shrink-0 flex items-center justify-center relative">
+            <svg viewBox="0 0 120 145" class="w-full h-full drop-shadow-[0_12px_18px_rgba(0,0,0,0.85)]" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="bagNavy" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#1A2234"/>
+                  <stop offset="55%" stop-color="#0E131F"/>
+                  <stop offset="100%" stop-color="#070A10"/>
+                </linearGradient>
+                <linearGradient id="bagSide" x1="0%" y1="0%" x2="100%" y2="0%">
+                  <stop offset="0%" stop-color="#080B12"/>
+                  <stop offset="100%" stop-color="#121827"/>
+                </linearGradient>
+                <linearGradient id="ribbonOrange" x1="0%" y1="0%" x2="100%" y2="100%">
+                  <stop offset="0%" stop-color="#FF9F1C"/>
+                  <stop offset="100%" stop-color="#E06D06"/>
+                </linearGradient>
+              </defs>
+              <!-- Alça Traseira Laranja/Âmbar -->
+              <path d="M40 36 C40 12, 74 12, 74 36" fill="none" stroke="#C25900" stroke-width="4.5" stroke-linecap="round"/>
+              <!-- Lateral 3D da Sacola -->
+              <polygon points="94,34 108,41 105,130 91,136" fill="url(#bagSide)" />
+              <!-- Frente da Sacola Boutique -->
+              <polygon points="16,36 94,34 91,136 13,134" fill="url(#bagNavy)" stroke="rgba(255,255,255,0.1)" stroke-width="0.8"/>
+              <!-- Dobra Superior Reforçada -->
+              <polygon points="16,36 94,34 94,45 16,47" fill="rgba(255,255,255,0.04)"/>
+              <!-- Ilhós Metálicos -->
+              <circle cx="38" cy="44" r="2.2" fill="#CBD5E1"/>
+              <circle cx="72" cy="43" r="2.2" fill="#CBD5E1"/>
+              <!-- Fita/Alça Frontal Laranja/Dourada Fiel à Foto do Google -->
+              <path d="M38 44 C38 15, 72 15, 72 43" fill="none" stroke="url(#ribbonOrange)" stroke-width="5" stroke-linecap="round"/>
+              <!-- Logo Oficial Harmo Store Estampada em Hot-Stamping Dourado/Âmbar -->
+              <g transform="translate(53, 88)">
+                <circle cx="0" cy="0" r="21" fill="none" stroke="#F5A623" stroke-width="2.4"/>
+                <circle cx="0" cy="0" r="18" fill="none" stroke="#F5A623" stroke-opacity="0.3" stroke-width="0.7"/>
+                <text x="0" y="0.5" text-anchor="middle" fill="#F5A623" font-family="Montserrat, Inter, sans-serif" font-weight="900" font-size="7.6" letter-spacing="0.4">HARMO</text>
+                <text x="0" y="7.5" text-anchor="middle" fill="#FFD452" font-family="Montserrat, Inter, sans-serif" font-weight="800" font-size="4.5" letter-spacing="1.2">STORE</text>
+              </g>
+            </svg>
+          </div>
+
+          <div class="text-left flex-1">
+            <span class="text-[10px] font-bold uppercase tracking-[0.18em] text-harmo-gold">Boutique Física • RS</span>
+            <h4 class="text-base font-extrabold text-white leading-snug mt-0.5">
+              Venha viver a experiência em Dois Irmãos.
+            </h4>
+            <p class="text-[11px] text-zinc-400 mt-1.5 leading-relaxed">
+              Referência no Vale dos Sinos, Ivoti, Novo Hamburgo, Sapiranga e clientes que vêm até de <strong class="text-zinc-200">Porto Alegre</strong> — além de entrega rápida em toda a região.
+            </p>
+          </div>
+        </div>
+
+        <!-- Botões Loja Física & Redes -->
+        <div class="mt-4 pt-3.5 border-t border-white/[0.07] grid grid-cols-2 gap-2.5">
+          <a href="https://www.google.com/maps/search/?api=1&query=Harmo+Store+Dois+Irmaos+RS" target="_blank" rel="noopener noreferrer" class="py-2.5 px-3 rounded-xl bg-white/[0.07] hover:bg-white/[0.13] border border-white/10 text-xs font-bold text-white flex items-center justify-center gap-1.5 transition">
+            <svg class="w-3.5 h-3.5 text-harmo-gold" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
+              <path stroke-linecap="round" stroke-linejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
+            </svg>
+            <span>Traçar Rota Maps</span>
+          </a>
+
+          <button onclick="openWhatsAppPreview('Olá Harmo Store! Vim pelo link da bio e gostaria de agendar uma visita na loja física em Dois Irmãos / consultar entrega.')" class="py-2.5 px-3 rounded-xl bg-harmo-gold/15 hover:bg-harmo-gold/25 border border-harmo-gold/35 text-xs font-bold text-harmo-gold flex items-center justify-center gap-1.5 transition">
+            <span>Agendar / Entrega</span>
+            <span>→</span>
+          </button>
+        </div>
+
+        <!-- Assinatura #NextLevel & Redes -->
+        <div class="mt-3.5 pt-3 border-t border-white/[0.05] flex items-center justify-between">
+          <span class="text-[11px] font-bold gold-gradient-text">Vem pro #NextLevel</span>
+          <div class="flex items-center gap-1.5">
+            <button onclick="notifyToast('Abrindo Instagram oficial @harmostore')" class="px-2.5 py-1 rounded-lg bg-white/[0.05] hover:bg-white/[0.1] text-[10px] font-medium text-zinc-300">Instagram</button>
+            <button onclick="notifyToast('Abrindo TikTok oficial Harmo Store')" class="px-2.5 py-1 rounded-lg bg-white/[0.05] hover:bg-white/[0.1] text-[10px] font-medium text-zinc-300">TikTok</button>
+            <button onclick="notifyToast('Abrindo YouTube Harmo Store')" class="px-2.5 py-1 rounded-lg bg-white/[0.05] hover:bg-white/[0.1] text-[10px] font-medium text-zinc-300">YouTube</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Rodapé Oficial com CNPJ Real -->
+      <footer class="mt-6 text-center space-y-1">
+        <p class="text-[11px] text-zinc-400 font-semibold">Harmo Store • Dois Irmãos, Rio Grande do Sul</p>
+        <p class="text-[10px] text-zinc-600">CNPJ: 39.422.026/0001-63 • Todos os Direitos Reservados</p>
+      </footer>
+    </section>
+
+  </main>
+
+  <!-- =========================================================
+       DOCK FLUTUANTE FIXO MOBILE (ZONA DO POLEGAR)
+       ========================================================= -->
+  <div class="fixed bottom-3 left-1/2 -translate-x-1/2 w-[calc(100%-22px)] max-w-[420px] z-40">
+    <div class="apple-glass rounded-2xl p-2 shadow-[0_18px_45px_rgba(0,0,0,0.92)] flex items-center gap-2">
+      <a href="#simulador-troca" class="px-3.5 py-3 rounded-xl bg-white/[0.07] hover:bg-white/[0.13] border border-white/10 text-xs font-bold text-zinc-200 transition shrink-0">
+        Dar Usado
+      </a>
+      <button onclick="openWhatsAppPreview('Olá equipe Harmo Store! 👋 Vim pelo link da bio (harmostore.com.br/bio) e gostaria de atendimento com um especialista.')" class="gold-btn flex-1 py-3 px-4 rounded-xl font-extrabold text-xs flex items-center justify-center gap-2">
+        <span class="w-2 h-2 rounded-full bg-emerald-950 animate-ping"></span>
+        <span>Chamar Especialista no Whats</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MODAL DE RELATO COMPLETO DO GOOGLE REVIEW
+       ========================================================= -->
+  <div id="reviewDetailModal" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-black/80 backdrop-blur-sm p-3">
+    <div class="w-full max-w-[420px] bg-[#141417] border border-white/15 rounded-3xl p-5 shadow-2xl">
+      <div class="flex items-start justify-between gap-3 mb-3">
+        <div class="flex items-center gap-2.5">
+          <div id="modalRevAvatar" class="w-10 h-10 rounded-full flex items-center justify-center font-bold text-sm text-white"></div>
+          <div>
+            <h4 id="modalRevName" class="text-sm font-bold text-white"></h4>
+            <p id="modalRevMeta" class="text-[11px] text-zinc-400"></p>
+          </div>
+        </div>
+        <button onclick="closeReviewModal()" class="w-8 h-8 rounded-full bg-white/10 text-zinc-300 hover:text-white flex items-center justify-center text-xs">✕</button>
+      </div>
+      <div class="flex items-center gap-2 mb-3">
+        <span class="text-harmo-gold text-sm">★★★★★</span>
+        <span id="modalRevTime" class="text-[11px] text-zinc-400"></span>
+      </div>
+      <p id="modalRevText" class="text-xs text-zinc-200 leading-relaxed bg-white/[0.03] border border-white/[0.06] rounded-2xl p-3.5"></p>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MODAL DE CATÁLOGO RÁPIDO (APPLE / XIAOMI / ACESSÓRIOS)
+       ========================================================= -->
+  <div id="catalogModal" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-black/80 backdrop-blur-sm p-0 sm:p-4">
+    <div class="w-full max-w-[430px] bg-[#121215] border-t sm:border border-white/15 rounded-t-3xl sm:rounded-3xl p-5 max-h-[85vh] flex flex-col shadow-2xl">
+      <div class="flex items-center justify-between pb-3 border-b border-white/10">
+        <div>
+          <span id="catModalTag" class="text-[10px] uppercase tracking-widest text-harmo-gold font-bold">Harmo Store</span>
+          <h3 id="catModalTitle" class="text-lg font-extrabold text-white">Tabela Atualizada</h3>
+        </div>
+        <button onclick="closeCatalog()" class="w-8 h-8 rounded-full bg-white/10 text-zinc-300 hover:text-white flex items-center justify-center">✕</button>
+      </div>
+      <div id="catModalList" class="py-3 space-y-2.5 overflow-y-auto"></div>
+      <div class="pt-3 border-t border-white/10">
+        <button onclick="closeCatalog(); openWhatsAppPreview('Olá Harmo Store! Vim pela tabela do link da bio e quero consultar valores atualizados.')" class="gold-btn w-full py-3 rounded-xl text-xs font-extrabold">
+          Pedir Lista Completa com Valores no WhatsApp →
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       MODAL DE PRÉVIA DO LEAD QUALIFICADO NO WHATSAPP
+       ========================================================= -->
+  <div id="waPreviewModal" class="fixed inset-0 z-50 hidden items-end sm:items-center justify-center bg-black/80 backdrop-blur-sm p-3">
+    <div class="w-full max-w-[420px] bg-[#131316] border border-white/15 rounded-3xl p-5 shadow-2xl">
+      <div class="flex items-center justify-between mb-3">
+        <div class="flex items-center gap-2.5">
+          <div class="w-9 h-9 rounded-full bg-emerald-500/20 border border-emerald-500/40 text-emerald-400 flex items-center justify-center font-extrabold text-sm">
+            W
+          </div>
+          <div>
+            <h4 class="text-sm font-extrabold text-white">Mensagem Pronta para o Especialista</h4>
+            <p class="text-[10px] text-zinc-400">Veja como o Diego e a equipe recebem o pedido</p>
+          </div>
+        </div>
+        <button onclick="closeWaModal()" class="w-7 h-7 rounded-full bg-white/10 text-zinc-400 hover:text-white flex items-center justify-center text-xs">✕</button>
+      </div>
+
+      <div class="rounded-2xl bg-[#0B141A] border border-emerald-500/25 p-3.5 mb-4">
+        <div class="text-[10px] text-emerald-400 font-semibold mb-1">WhatsApp Harmo Store • Dois Irmãos:</div>
+        <p id="waPreviewText" class="text-xs text-zinc-100 leading-relaxed whitespace-pre-line"></p>
+      </div>
+
+      <div class="flex gap-2">
+        <button onclick="copyWaPreview()" class="flex-1 py-3 rounded-xl bg-white/10 hover:bg-white/15 text-xs font-semibold text-white transition">
+          Copiar Mensagem
+        </button>
+        <button onclick="closeWaModal(); notifyToast('Abrindo conversa com especialista Harmo Store!');" class="flex-1 py-3 rounded-xl bg-emerald-500 hover:bg-emerald-400 text-black font-extrabold text-xs transition">
+          Enviar no Whats →
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- TOAST NOTIFICATION -->
+  <div id="toastBanner" class="fixed top-16 left-1/2 -translate-x-1/2 z-50 pointer-events-none opacity-0 transition-all duration-300 transform -translate-y-2">
+    <div class="px-4 py-2.5 rounded-full bg-zinc-900/95 border border-harmo-gold/50 text-xs text-white font-semibold shadow-2xl flex items-center gap-2">
+      <span class="w-2 h-2 rounded-full bg-harmo-gold"></span>
+      <span id="toastMsg">Copiado!</span>
+    </div>
+  </div>
+
+  <script>
+    // =========================================================================
+    // 1. DADOS DAS 3 GERAÇÕES (IPHONE 18 PRO MAX, IPHONE 17 PRO, IPHONE 16 PRO)
+    // =========================================================================
+    const PHONE_GENERATIONS = {
+      '18promax': {
+        title: 'iPhone 18 Pro Max',
+        eyebrow: 'DESTAQUE • NOVA GERAÇÃO PRO MAX',
+        subtitle: 'Acabamento Bordô metálico profundo, barra óptica horizontal chanfrada e autonomia recorde.',
+        cameraStyle: 'wide-bar',
+        twoTone: true,
+        islandWidth: '36px',
+        wallpaperMode: 'waves18',
+        colors: [
+          {
+            key: 'bordo',
+            name: 'Bordô',
+            swatchBg: 'radial-gradient(circle at 30% 30%, #8E3746, #42111A)',
+            frameLight: '#9C4857',
+            frameMid: '#581F29',
+            frameDark: '#26080E',
+            backTop: '#4A1720',
+            backPanel: '#692633',
+            backPanelDark: '#3D121A',
+            lensRing: '#A65564',
+            spotlight: 'radial-gradient(circle, #9E2B3E 0%, #3F0E17 68%, transparent 100%)',
+            wavePrimary: '#D96B7E',
+            waveSecondary: '#581F29'
+          },
+          {
+            key: 'glacial',
+            name: 'Azul Glacial',
+            swatchBg: 'radial-gradient(circle at 30% 30%, #C4D7EA, #7A95B0)',
+            frameLight: '#C5D8EB',
+            frameMid: '#95AEC7',
+            frameDark: '#4F657B',
+            backTop: '#8BA5BF',
+            backPanel: '#A6BED6',
+            backPanelDark: '#7C96B0',
+            lensRing: '#C6D8EA',
+            spotlight: 'radial-gradient(circle, #95AEC7 0%, #34495E 68%, transparent 100%)',
+            wavePrimary: '#BFE0FF',
+            waveSecondary: '#4B6B88'
+          },
+          {
+            key: 'prateado18',
+            name: 'Prateado',
+            swatchBg: 'radial-gradient(circle at 30% 30%, #FFFFFF, #BFC5CE)',
+            frameLight: '#FFFFFF',
+            frameMid: '#DCE0E6',
+            frameDark: '#8D939E',
+            backTop: '#D5D9E0',
+            backPanel: '#ECEFF4',
+            backPanelDark: '#C5CBD4',
+            lensRing: '#F8FAFC',
+            spotlight: 'radial-gradient(circle, #E2E8F0 0%, #475569 68%, transparent 100%)',
+            wavePrimary: '#F1F5F9',
+            waveSecondary: '#64748B'
+          },
+          {
+            key: 'obsidiana',
+            name: 'Preto Obsidiana',
+            swatchBg: 'radial-gradient(circle at 30% 30%, #52555E, #141518)',
+            frameLight: '#585B66',
+            frameMid: '#24262B',
+            frameDark: '#0C0D0F',
+            backTop: '#18191D',
+            backPanel: '#282A30',
+            backPanelDark: '#131417',
+            lensRing: '#525560',
+            spotlight: 'radial-gradient(circle, #52525B 0%, #18181B 68%, transparent 100%)',
+            wavePrimary: '#94A3B8',
+            waveSecondary: '#1E293B'
+          }
+        ]
+      },
+
+      '17pro': {
+        title: 'iPhone 17 Pro',
+        eyebrow: 'DESIGN UNIBODY • BARRA PRO FULL-WIDTH',
+        subtitle: 'Icônico Laranja Cósmico com barra horizontal de ponta a ponta e painel traseiro bicolor.',
+        cameraStyle: 'wide-bar',
+        twoTone: true,
+        islandWidth: '40px',
+        wallpaperMode: 'neon17',
+        colors: [
+          {
+            key: 'laranja',
+            name: 'Laranja Cósmico',
+            swatchBg: 'radial-gradient(circle at 30% 30%, #FF964F, #C94D09)',
+            frameLight: '#FF9A57',
+            frameMid: '#E5671B',
+            frameDark: '#8A3405',
+            backTop: '#D95B12',
+            backPanel: '#F0762B',
+            backPanelDark: '#C44E0A',
+            lensRing: '#FFA366',
+            spotlight: 'radial-gradient(circle, #F97316 0%, #7C2D12 68%, transparent 100%)',
+            wavePrimary: '#FF944D',
+            waveSecondary: '#9A3412'
+          },
+          {
+            key: 'azulprofundo',
+            name: 'Azul Profundo',
+            swatchBg: 'radial-gradient(circle at 30% 30%, #48689A, #19273D)',
+            frameLight: '#5879AD',
+            frameMid: '#263A57',
+            frameDark: '#101A29',
+            backTop: '#1F314A',
+            backPanel: '#30496E',
+            backPanelDark: '#19283D',
+            lensRing: '#6384B8',
+            spotlight: 'radial-gradient(circle, #3B82F6 0%, #1E3A8A 68%, transparent 100%)',
+            wavePrimary: '#60A5FA',
+            waveSecondary: '#1E3A8A'
+          },
+          {
+            key: 'prateado17',
+            name: 'Prateado',
+            swatchBg: 'radial-gradient(circle at 30% 30%, #FFFFFF, #B8BEC7)',
+            frameLight: '#FFFFFF',
+            frameMid: '#D8DCE2',
+            frameDark: '#8A9099',
+            backTop: '#CFD4DC',
+            backPanel: '#EAEEF3',
+            backPanelDark: '#C1C7D0',
+            lensRing: '#F8FAFC',
+            spotlight: 'radial-gradient(circle, #E2E8F0 0%, #475569 68%, transparent 100%)',
+            wavePrimary: '#E2E8F0',
+            waveSecondary: '#475569'
+          },
+          {
+            key: 'preto17',
+            name: 'Preto Espacial',
+            swatchBg: 'radial-gradient(circle at 30% 30%, #52545B, #17181B)',
+            frameLight: '#575A63',
+            frameMid: '#25262B',
+            frameDark: '#0D0E11',
+            backTop: '#1A1B1F',
+            backPanel: '#2B2D33',
+            backPanelDark: '#151619',
+            lensRing: '#5A5D66',
+            spotlight: 'radial-gradient(circle, #52525B 0%, #18181B 68%, transparent 100%)',
+            wavePrimary: '#F5A623',
+            waveSecondary: '#3F3F46'
+          }
+        ]
+      },
+
+      '16pro': {
+        title: 'iPhone 16 Pro',
+        eyebrow: 'TITÂNIO GRAU 5 • CAMPEÃO DE VENDAS',
+        subtitle: 'Acabamento em Titânio Deserto acetinado com controle dedicado de câmera e pronta-entrega.',
+        cameraStyle: 'square-bump',
+        twoTone: false,
+        islandWidth: '43px',
+        wallpaperMode: 'orb16',
+        colors: [
+          {
+            key: 'deserto',
+            name: 'Titânio Deserto',
+            swatchBg: 'radial-gradient(circle at 30% 30%, #E7D3BC, #A88D70)',
+            frameLight: '#E5D1BA',
+            frameMid: '#C5AE96',
+            frameDark: '#786550',
+            backTop: '#CBB59E',
+            backPanel: '#CBB59E',
+            backPanelDark: '#9E8770',
+            lensRing: '#E6D2BA',
+            spotlight: 'radial-gradient(circle, #E5B84B 0%, #785516 68%, transparent 100%)',
+            wavePrimary: '#F3D299',
+            waveSecondary: '#7A5628'
+          },
+          {
+            key: 'natural',
+            name: 'Titânio Natural',
+            swatchBg: 'radial-gradient(circle at 30% 30%, #D4D1CA, #85827B)',
+            frameLight: '#D4D1CA',
+            frameMid: '#9E9B95',
+            frameDark: '#5C5A55',
+            backTop: '#B2AFA8',
+            backPanel: '#B2AFA8',
+            backPanelDark: '#87847D',
+            lensRing: '#D1CECA',
+            spotlight: 'radial-gradient(circle, #D4D0C8 0%, #575550 68%, transparent 100%)',
+            wavePrimary: '#DBD8D0',
+            waveSecondary: '#575550'
+          },
+          {
+            key: 'branco16',
+            name: 'Titânio Branco',
+            swatchBg: 'radial-gradient(circle at 30% 30%, #FFFFFF, #C9C9CE)',
+            frameLight: '#FFFFFF',
+            frameMid: '#E2E2E5',
+            frameDark: '#96969C',
+            backTop: '#F0F0F2',
+            backPanel: '#F0F0F2',
+            backPanelDark: '#CFCFD4',
+            lensRing: '#FFFFFF',
+            spotlight: 'radial-gradient(circle, #F4F4F5 0%, #52525B 68%, transparent 100%)',
+            wavePrimary: '#BAE6FD',
+            waveSecondary: '#1E3A8A'
+          },
+          {
+            key: 'preto16',
+            name: 'Titânio Preto',
+            swatchBg: 'radial-gradient(circle at 30% 30%, #525357, #1A1A1D)',
+            frameLight: '#595A60',
+            frameMid: '#28292C',
+            frameDark: '#101012',
+            backTop: '#26272A',
+            backPanel: '#26272A',
+            backPanelDark: '#161719',
+            lensRing: '#58595E',
+            spotlight: 'radial-gradient(circle, #52525B 0%, #18181B 68%, transparent 100%)',
+            wavePrimary: '#818CF8',
+            waveSecondary: '#1E1B4B'
+          }
+        ]
+      }
+    };
+
+    // =========================================================================
+    // 2. AS 9 AVALIAÇÕES REAIS DO GOOGLE (669 AVALIAÇÕES • DOIS IRMÃOS - RS)
+    // =========================================================================
+    const REAL_GOOGLE_REVIEWS = [
+      {
+        name: 'Thayna Romanelli',
+        meta: '3 avaliações · 3 fotos',
+        time: 'uma semana atrás',
+        isNew: true,
+        avatarBg: 'bg-gradient-to-br from-amber-600 to-rose-700',
+        initial: 'T',
+        highlight: 'Veio de Porto Alegre até Dois Irmãos',
+        text: 'Por indicação, entrei em contato com a loja pelo WhatsApp, estava indecisa sobre qual aparelho adquirir, tive um ótimo pré-atendimento, solucionando dúvidas, enviando fotos e vídeos dos modelos para eu ter uma boa comparação. Sou de Porto Alegre, e essa experiência me motivou a ir até Dois Irmãos para realizar minha compra. Na loja, fui atendida pelo Diego, que foi muito atencioso e paciente, esclarecendo até minhas dúvidas mais básicas sobre a nova tecnologia do iPhone. Prontamente disposto, realizou todo o processo de migração dos dados do aparelho antigo para o novo. Fiquei muito satisfeita com a experiência! Valeu a pena o deslocamento e o investimento. Recomendo a loja Harmo Store com certeza!'
+      },
+      {
+        name: 'Marlon Karr',
+        meta: 'Local Guide · 13 avaliações · 5 fotos',
+        time: '2 meses atrás',
+        isNew: false,
+        isLocalGuide: true,
+        avatarBg: 'bg-gradient-to-br from-sky-600 to-slate-800',
+        initial: 'M',
+        highlight: 'Dois brindes + Topo de linha',
+        text: 'Local top e vendedor muito conectado com os produtos que vende, sabia tudo. Negociação rápida e objetiva. Dois brindes pela compra! Só aparelho topo de linha!'
+      },
+      {
+        name: 'pablo rafael',
+        meta: '2 avaliações · 5 fotos',
+        time: 'uma semana atrás',
+        isNew: true,
+        avatarBg: 'bg-pink-600',
+        initial: 'p',
+        highlight: 'Agilidade na entrega',
+        text: 'Sem palavras pra descrever, o atendimento tops dos guris e a agilidade da entrega me surpreendeu, sem contar na qualidade dos produtos, foi minha primeira compra e recomendo de mais pra quem quer trocar de celular sem preocupação. Parabéns gurizada 👏👏'
+      },
+      {
+        name: 'Veridiana Santos (Very)',
+        meta: '7 avaliações · 1 foto',
+        time: 'um mês atrás',
+        isNew: false,
+        avatarBg: 'bg-slate-600',
+        initial: 'V',
+        highlight: 'Ganhou brinde na roleta',
+        text: 'Super indico, os guris super atenciosos. Nos atenderam com a maior atenção. E ainda ganhei um brinde na roleta 😂'
+      },
+      {
+        name: 'Alan Pereira',
+        meta: '6 avaliações',
+        time: '4 meses atrás',
+        isNew: false,
+        avatarBg: 'bg-gradient-to-br from-zinc-600 to-zinc-800',
+        initial: 'A',
+        highlight: 'Atendimento impecável do Diego',
+        text: 'Quero agradecer ao Diego, da Harmo Store, pelo atendimento impecável desde o primeiro contato. Sempre muito atencioso, prestativo e transparente em cada detalhe e orçamento. Comprei um relógio e fiquei extremamente satisfeito, tanto com a qualidade do produto quanto com toda a experiência de compra. Recomendo a Harmo Store de olhos fechados!'
+      },
+      {
+        name: 'Vagner Sborges',
+        meta: '8 avaliações',
+        time: '2 meses atrás',
+        isNew: false,
+        avatarBg: 'bg-gradient-to-br from-emerald-600 to-teal-800',
+        initial: 'V',
+        highlight: 'Atendimento nota 10',
+        text: 'Excelente experiência! Fui muito bem atendido, tudo foi de primeira qualidade. Atendimento nota 10, ambiente agradável e equipe muito atenciosa. Um estabelecimento que realmente merece reconhecimento. Recomendo de olhos fechados e com certeza voltarei!'
+      },
+      {
+        name: 'Luci Telch',
+        meta: '7 avaliações',
+        time: '3 semanas atrás',
+        isNew: true,
+        avatarBg: 'bg-gradient-to-br from-indigo-600 to-purple-800',
+        initial: 'L',
+        highlight: 'Veio por indicação + Brinde',
+        text: 'Fiz a compra através de indicação. Desde o primeiro contato o atendimento foi muito bom, recebi o telefone e junto com ele veio um brinde. Muito Obrigada e certamente faremos mais negócios.'
+      },
+      {
+        name: 'Donald braga',
+        meta: 'Local Guide · 16 avaliações',
+        time: '3 meses atrás',
+        isNew: false,
+        isLocalGuide: true,
+        avatarBg: 'bg-gradient-to-br from-orange-600 to-amber-800',
+        initial: 'D',
+        highlight: 'Consultoria paciente sob medida',
+        text: 'Super comunicativo, aquele tipo de vendedor que está disposto a te deixar satisfeito. Atencioso, bem informado. Passaram 3 dias me explicando e tirando todas as dúvidas, analisando e dando opções que combinam com o meu perfil.'
+      },
+      {
+        name: 'Mariaa Cel',
+        meta: '1 avaliação · 1 foto',
+        time: '5 meses atrás',
+        isNew: false,
+        avatarBg: 'bg-purple-600',
+        initial: 'M',
+        highlight: 'iPhone 14 impecável',
+        text: 'Sinceramente, estou muito feliz com a minha compra. O iPhone 14 veio com uma qualidade muito boa, é lindo e superou as minhas expectativas. Valeu muito a pena. Estou adorando o celular e muito satisfeita com a escolha que fiz.'
+      }
+    ];
+
+    const CATALOG_DATA = {
+      apple: {
+        tag: 'Lacrados & Seminovos Grau A+',
+        title: 'Tabela Apple Harmo Store',
+        items: [
+          { name: 'iPhone 18 Pro Max & 18 Pro', desc: '256GB / 512GB / 1TB • Bordô, Azul Glacial, Prateado e Preto', badge: 'Lançamento' },
+          { name: 'iPhone 17 Pro & 17 Pro Max', desc: '256GB / 512GB • Laranja Cósmico, Azul Profundo e Prateado', badge: 'Destaque' },
+          { name: 'iPhone 17 & 17 Air', desc: '128GB / 256GB • Ultrafino, Lavanda, Azul Névoa e Preto', badge: 'Novo' },
+          { name: 'iPhone 16 Pro & 16 Pro Max', desc: '128GB / 256GB • Titânio Deserto, Natural, Branco e Preto', badge: 'Pronta Entrega' },
+          { name: 'iPhone 14 e 15 (Seminovos VIP)', desc: 'Revisados 100% originais, bateria alta + garantia Harmo', badge: 'Custo-Benefício' },
+          { name: 'Apple Watch, AirPods & MacBooks', desc: 'Linha completa para fechar seu ecossistema Apple', badge: 'Relógios & Mac' }
+        ]
+      },
+      xiaomi: {
+        tag: 'Pronta Entrega & Garantia Harmo',
+        title: 'Linha Xiaomi Oficial',
+        items: [
+          { name: 'Redmi Note 15 & Note 15 Pro 5G', desc: '256GB / 512GB • Campeão da foto oficial da Harmo Store', badge: 'Mais Vendido' },
+          { name: 'Linha Poco X7 Pro / F7 5G', desc: 'Máxima performance, tela AMOLED 120Hz e carregamento turbo', badge: 'Performance' },
+          { name: 'Redmi 14C / Note 14', desc: 'Excelente bateria e custo-benefício para o dia a dia', badge: 'Oportunidade' }
+        ]
+      },
+      acessorios: {
+        tag: 'Proteção Premium & Mimos Harmo',
+        title: 'Acessórios & Roleta de Brindes',
+        items: [
+          { name: 'Roleta de Brindes Harmo Store', desc: 'Na compra do seu aparelho você gira e ganha mimos exclusivos!', badge: 'Experiência Loja' },
+          { name: 'Fonte USB-C 20W Original Apple', desc: 'Carregamento rápido seguro com nota e garantia', badge: 'Essencial' },
+          { name: 'Cases MagSafe + Película Safira', desc: 'Aplicação perfeita na hora pelos guris na loja', badge: 'Proteção Total' },
+          { name: 'Carregadores MagSafe, Cabos & Áudio', desc: 'Linha completa homologada de alta durabilidade', badge: 'VIP' }
+        ]
+      }
+    };
+
+    // =========================================================================
+    // 3. MOTOR DE WALLPAPER OLED EM <CANVAS> DE ALTA DEFINIÇÃO
+    // =========================================================================
+    function renderOledWallpaper(mode, c1, c2) {
+      const canvas = document.getElementById('oledCanvas');
+      if (!canvas) return;
+      const ctx = canvas.getContext('2d');
+      const w = canvas.width;
+      const h = canvas.height;
+
+      ctx.clearRect(0, 0, w, h);
+      ctx.fillStyle = '#030305';
+      ctx.fillRect(0, 0, w, h);
+
+      if (mode === 'waves18') {
+        // Wallpaper oficial estilo iPhone 18 Pro: túnel escultural de ondas de vidro translúcidas iluminadas
+        const bgGrad = ctx.createRadialGradient(w * 0.5, h * 0.45, 10, w * 0.5, h * 0.5, h * 0.7);
+        bgGrad.addColorStop(0, c2);
+        bgGrad.addColorStop(1, '#040406');
+        ctx.fillStyle = bgGrad;
+        ctx.fillRect(0, 0, w, h);
+
+        const ribs = [0.22, 0.36, 0.50, 0.64, 0.78];
+        ribs.forEach((ry, idx) => {
+          const yCenter = h * ry;
+          const pillGrad = ctx.createLinearGradient(0, yCenter - 48, w, yCenter + 48);
+          pillGrad.addColorStop(0, c1);
+          pillGrad.addColorStop(0.5, 'rgba(255,255,255,0.12)');
+          pillGrad.addColorStop(1, c1);
+
+          ctx.save();
+          ctx.beginPath();
+          const padX = 16 + (idx % 2) * 8;
+          ctx.roundRect(padX, yCenter - 38, w - padX * 2, 76, 38);
+          ctx.fillStyle = pillGrad;
+          ctx.globalAlpha = 0.36;
+          ctx.fill();
+
+          ctx.lineWidth = 2.2;
+          ctx.strokeStyle = c1;
+          ctx.globalAlpha = 0.85;
+          ctx.stroke();
+          ctx.restore();
+        });
+
+        // Spine central escuro estilo vidro curvo
+        const centerShadow = ctx.createLinearGradient(w * 0.25, 0, w * 0.75, 0);
+        centerShadow.addColorStop(0, 'rgba(0,0,0,0)');
+        centerShadow.addColorStop(0.5, 'rgba(0,0,0,0.68)');
+        centerShadow.addColorStop(1, 'rgba(0,0,0,0)');
+        ctx.fillStyle = centerShadow;
+        ctx.fillRect(0, 0, w, h);
+
+      } else if (mode === 'neon17') {
+        // Wallpaper oficial estilo iPhone 17 Pro: contornos tipográficos neon brilhantes sobre OLED preto puro
+        ctx.fillStyle = '#020203';
+        ctx.fillRect(0, 0, w, h);
+
+        const shapes = [
+          { y: 115, h: 95, r: 44, inset: 22 },
+          { y: 235, h: 115, r: 52, inset: 28 },
+          { y: 375, h: 105, r: 48, inset: 22 },
+          { y: 500, h: 78, r: 36, inset: 34 }
+        ];
+
+        shapes.forEach((s, i) => {
+          ctx.save();
+          ctx.shadowColor = c1;
+          ctx.shadowBlur = 24;
+          ctx.strokeStyle = c1;
+          ctx.lineWidth = 4.5;
+
+          ctx.beginPath();
+          if (i % 2 === 0) {
+            ctx.roundRect(s.inset, s.y, w - s.inset * 2, s.h, s.r);
+          } else {
+            ctx.moveTo(s.inset + 30, s.y);
+            ctx.lineTo(w - s.inset, s.y);
+            ctx.arcTo(w - s.inset + 20, s.y + s.h / 2, w - s.inset, s.y + s.h, 45);
+            ctx.lineTo(s.inset + 30, s.y + s.h);
+            ctx.arcTo(s.inset - 15, s.y + s.h / 2, s.inset + 30, s.y, 45);
+            ctx.closePath();
+          }
+          ctx.stroke();
+
+          // Filete branco incandescente interno
+          ctx.shadowBlur = 6;
+          ctx.strokeStyle = 'rgba(255,255,255,0.82)';
+          ctx.lineWidth = 1.4;
+          ctx.stroke();
+          ctx.restore();
+        });
+
+      } else {
+        // Wallpaper oficial estilo iPhone 16 Pro: esferas metálicas douradas/titânio luminosas
+        const g1 = ctx.createRadialGradient(w * 0.5, h * 0.42, 12, w * 0.5, h * 0.42, w * 0.72);
+        g1.addColorStop(0, c1);
+        g1.addColorStop(0.5, c2);
+        g1.addColorStop(1, '#040406');
+        ctx.fillStyle = g1;
+        ctx.fillRect(0, 0, w, h);
+
+        ctx.save();
+        ctx.beginPath();
+        ctx.arc(w * 0.5, h * 0.48, 92, 0, Math.PI * 2);
+        const orbGrad = ctx.createRadialGradient(w * 0.35, h * 0.38, 8, w * 0.5, h * 0.48, 95);
+        orbGrad.addColorStop(0, 'rgba(255,255,255,0.75)');
+        orbGrad.addColorStop(0.35, c1);
+        orbGrad.addColorStop(0.85, 'rgba(0,0,0,0.88)');
+        orbGrad.addColorStop(1, c2);
+        ctx.fillStyle = orbGrad;
+        ctx.fill();
+        ctx.lineWidth = 1.5;
+        ctx.strokeStyle = 'rgba(255,255,255,0.4)';
+        ctx.stroke();
+        ctx.restore();
+      }
+    }
+
+    // =========================================================================
+    // 4. CONTROLE DO ESTÚDIO 360° (TOUCH DRAG, SLIDER, SNAP & AUTO-SPIN 60FPS)
+    // =========================================================================
+    let activeGenKey = '18promax';
+    let activeColorIdx = 0;
+
+    let currentAngleY = 155; // Começa mostrando as novas câmeras em ângulo dramático de estúdio
+    let targetAngleY = null;
+    let isAutoSpinning = true;
+    let isPointerDown = false;
+    let pointerStartX = 0;
+    let lastTouchTimestamp = 0;
+
+    let selectedTradeCap = '128GB';
+    let selectedTradeBat = '85% a 89%';
+
+    const chassisEl = document.getElementById('iphoneChassis');
+    const stageEl = document.getElementById('studioStage');
+    const sliderEl = document.getElementById('slider360');
+    const readoutEl = document.getElementById('angleReadout');
+
+    function normalizeDeg(deg) {
+      let n = deg % 360;
+      if (n < 0) n += 360;
+      return n;
+    }
+
+    function studioRenderLoop() {
+      const now = Date.now();
+
+      if (targetAngleY !== null) {
+        const diff = targetAngleY - currentAngleY;
+        if (Math.abs(diff) < 0.4) {
+          currentAngleY = targetAngleY;
+          targetAngleY = null;
+        } else {
+          currentAngleY += diff * 0.14;
+        }
+      } else if (isAutoSpinning && !isPointerDown && (now - lastTouchTimestamp > 1600)) {
+        currentAngleY = (currentAngleY + 0.42) % 360;
+      }
+
+      const norm = normalizeDeg(currentAngleY);
+      const tiltX = Math.sin((norm * Math.PI) / 180) * 4.5;
+      chassisEl.style.transform = `rotateX(${tiltX.toFixed(2)}deg) rotateY(${currentAngleY.toFixed(2)}deg)`;
+
+      // Move o reflexo especular dinamicamente conforme o giro do vidro
+      const sheenPercent = 15 + ((Math.sin((norm * Math.PI) / 180) + 1) * 35);
+      chassisEl.style.setProperty('--sheen-pos', `${sheenPercent.toFixed(1)}%`);
+
+      // Atualiza Slider e Leitor de Graus
+      const rounded = Math.round(norm);
+      if (!isPointerDown) {
+        sliderEl.value = rounded;
+      }
+      readoutEl.textContent = `360° • ${rounded}°`;
+
+      requestAnimationFrame(studioRenderLoop);
+    }
+
+    // Arrastar com o dedo ou mouse no palco 3D
+    stageEl.addEventListener('pointerdown', (e) => {
+      if (e.target.closest('button')) return;
+      isPointerDown = true;
+      targetAngleY = null;
+      pointerStartX = e.clientX;
+      lastTouchTimestamp = Date.now();
+      stageEl.setPointerCapture(e.pointerId);
+    });
+
+    stageEl.addEventListener('pointermove', (e) => {
+      if (!isPointerDown) return;
+      const dx = e.clientX - pointerStartX;
+      currentAngleY += dx * 0.8;
+      pointerStartX = e.clientX;
+      lastTouchTimestamp = Date.now();
+      sliderEl.value = Math.round(normalizeDeg(currentAngleY));
+    });
+
+    stageEl.addEventListener('pointerup', () => {
+      isPointerDown = false;
+      lastTouchTimestamp = Date.now();
+    });
+
+    stageEl.addEventListener('pointercancel', () => {
+      isPointerDown = false;
+    });
+
+    function onSliderRotate(val) {
+      targetAngleY = null;
+      currentAngleY = parseFloat(val);
+      lastTouchTimestamp = Date.now();
+    }
+
+    function snapToAngle(deg) {
+      lastTouchTimestamp = Date.now();
+      // Interpola suavemente até o ângulo escolhido
+      currentAngleY = normalizeDeg(currentAngleY);
+      targetAngleY = deg;
+    }
+
+    function toggleAutoSpin() {
+      isAutoSpinning = !isAutoSpinning;
+      targetAngleY = null;
+      const dot = document.getElementById('autoSpinDot');
+      const label = document.getElementById('autoSpinLabel');
+      const btn = document.getElementById('autoSpinBtn');
+
+      if (isAutoSpinning) {
+        lastTouchTimestamp = 0;
+        label.textContent = 'Girando 360°';
+        dot.className = 'w-1.5 h-1.5 rounded-full bg-harmo-gold animate-pulse';
+        btn.classList.add('border-harmo-gold/40', 'text-harmo-gold');
+      } else {
+        label.textContent = 'Giro Pausado';
+        dot.className = 'w-1.5 h-1.5 rounded-full bg-zinc-500';
+        btn.classList.remove('text-harmo-gold');
+        btn.classList.add('text-zinc-300');
+      }
+    }
+
+    // Alternar entre iPhone 18 Pro Max, iPhone 17 Pro e iPhone 16 Pro
+    function switchGeneration(genKey) {
+      activeGenKey = genKey;
+      activeColorIdx = 0;
+      const gen = PHONE_GENERATIONS[genKey];
+
+      // Atualiza abas
+      document.querySelectorAll('.gen-tab').forEach(btn => {
+        btn.className = 'gen-tab py-2 px-2 rounded-xl text-[11px] font-semibold text-zinc-400 hover:text-white transition flex items-center justify-center gap-1';
+      });
+      const activeTab = document.getElementById(`tab-${genKey}`);
+      activeTab.className = 'gen-tab py-2 px-2 rounded-xl text-[11px] font-bold bg-white text-black shadow transition flex items-center justify-center gap-1';
+
+      // Textos Hero
+      document.getElementById('heroEyebrow').textContent = gen.eyebrow;
+      document.getElementById('heroTitle').textContent = gen.title;
+      document.getElementById('heroSubtitle').textContent = gen.subtitle;
+      document.getElementById('dynamicIsland').style.width = gen.islandWidth;
+
+      // Geometria do Módulo de Câmeras Traseiro (Barra Larga vs Quadrado Clássico)
+      const camIsland = document.getElementById('cameraIsland');
+      const twoTonePanel = document.getElementById('twoTonePanel');
+      const rearLogo = document.getElementById('rearAppleLogo');
+
+      if (gen.cameraStyle === 'wide-bar') {
+        camIsland.classList.remove('square-bump');
+        camIsland.classList.add('wide-bar');
+        twoTonePanel.style.opacity = '1';
+        rearLogo.style.top = '57%';
+      } else {
+        camIsland.classList.remove('wide-bar');
+        camIsland.classList.add('square-bump');
+        twoTonePanel.style.opacity = '0';
+        rearLogo.style.top = '51%';
+      }
+
+      renderColorSwatches();
+      applyPhoneColor(0, true);
+    }
+
+    function renderColorSwatches() {
+      const gen = PHONE_GENERATIONS[activeGenKey];
+      const container = document.getElementById('colorSwatchesContainer');
+      container.innerHTML = gen.colors.map((c, idx) => `
+        <button
+          onclick="applyPhoneColor(${idx}, true)"
+          id="swatch-btn-${idx}"
+          aria-label="${c.name}"
+          title="${c.name}"
+          class="w-7 h-7 rounded-full transition transform ${idx === activeColorIdx ? 'ring-2 ring-harmo-gold ring-offset-2 ring-offset-black scale-110' : 'ring-1 ring-white/25 ring-offset-2 ring-offset-black hover:scale-105'}"
+          style="background: ${c.swatchBg};">
+        </button>
+      `).join('');
+    }
+
+    function applyPhoneColor(colorIdx, spinPreview = false) {
+      activeColorIdx = colorIdx;
+      const gen = PHONE_GENERATIONS[activeGenKey];
+      const c = gen.colors[colorIdx];
+
+      chassisEl.style.setProperty('--frame-light', c.frameLight);
+      chassisEl.style.setProperty('--frame-mid', c.frameMid);
+      chassisEl.style.setProperty('--frame-dark', c.frameDark);
+      chassisEl.style.setProperty('--back-top', c.backTop);
+      chassisEl.style.setProperty('--back-panel', c.backPanel);
+      chassisEl.style.setProperty('--back-panel-dark', c.backPanelDark);
+      chassisEl.style.setProperty('--lens-ring', c.lensRing);
+
+      document.getElementById('ambientSpotlight').style.background = c.spotlight;
+      document.getElementById('activeColorLabel').innerHTML = `Acabamento — <strong class="text-white">${c.name}</strong>`;
+      document.getElementById('heroCtaText').textContent = `Consultar ${gen.title} • ${c.name}`;
+
+      // Destaca bolinha ativa
+      gen.colors.forEach((_, idx) => {
+        const btn = document.getElementById(`swatch-btn-${idx}`);
+        if (!btn) return;
+        btn.className = idx === colorIdx
+          ? 'w-7 h-7 rounded-full transition transform ring-2 ring-harmo-gold ring-offset-2 ring-offset-black scale-110'
+          : 'w-7 h-7 rounded-full transition transform ring-1 ring-white/25 ring-offset-2 ring-offset-black hover:scale-105';
+      });
+
+      // Re-renderiza o papel de parede OLED de alta definição na cor escolhida
+      renderOledWallpaper(gen.wallpaperMode, c.wavePrimary, c.waveSecondary);
+
+      if (spinPreview) {
+        currentAngleY = normalizeDeg(currentAngleY);
+        targetAngleY = currentAngleY + 55;
+      }
+    }
+
+    function quoteCurrentHeroPhone() {
+      const gen = PHONE_GENERATIONS[activeGenKey];
+      const color = gen.colors[activeColorIdx];
+      const msg = `Olá equipe Harmo Store! 👋\nVim pela vitrine 360° da Bio (harmostore.com.br/bio) e gostaria de consultar valores e disponibilidade:\n\n📱 Modelo: *${gen.title}*\n🎨 Cor: *${color.name}*`;
+      openWhatsAppPreview(msg);
+    }
+
+    // =========================================================================
+    // 5. CARROSSEL DAS 9 AVALIAÇÕES REAIS DO GOOGLE
+    // =========================================================================
+    function renderGoogleReviews() {
+      const track = document.getElementById('reviewsTrack');
+      const dots = document.getElementById('reviewDots');
+
+      track.innerHTML = REAL_GOOGLE_REVIEWS.map((rev, idx) => {
+        const isLong = rev.text.length > 185;
+        const displayExcerpt = isLong ? rev.text.slice(0, 182) + '...' : rev.text;
+
+        return `
+          <article class="min-w-[292px] max-w-[292px] snap-center apple-card rounded-3xl p-4 flex flex-col justify-between text-left">
+            <div>
+              <!-- Cabeçalho Cliente Google -->
+              <div class="flex items-start justify-between gap-2 mb-2.5">
+                <div class="flex items-center gap-2.5">
+                  <div class="relative">
+                    <div class="w-9 h-9 rounded-full ${rev.avatarBg} text-white font-bold text-sm flex items-center justify-center shadow">
+                      ${rev.initial}
+                    </div>
+                    ${rev.isLocalGuide ? `<span title="Local Guide" class="absolute -bottom-0.5 -right-0.5 w-4 h-4 rounded-full bg-orange-500 border-2 border-zinc-900 text-[8px] text-white flex items-center justify-center font-black">★</span>` : ''}
+                  </div>
+                  <div>
+                    <div class="text-xs font-bold text-white leading-tight">${rev.name}</div>
+                    <div class="text-[10px] text-zinc-400 mt-0.5">${rev.meta}</div>
+                  </div>
+                </div>
+                <div class="w-5 h-5 rounded-full bg-white/95 flex items-center justify-center text-[11px] font-black shrink-0">
+                  <span class="bg-gradient-to-br from-blue-600 via-red-500 to-yellow-500 bg-clip-text text-transparent">G</span>
+                </div>
+              </div>
+
+              <!-- Estrelas + Tempo + Selo Novo -->
+              <div class="flex items-center gap-1.5 mb-2">
+                <span class="text-harmo-gold text-xs tracking-tight">★★★★★</span>
+                <span class="text-[10px] text-zinc-400">${rev.time}</span>
+                ${rev.isNew ? `<span class="px-1.5 py-0.2 rounded bg-white/10 border border-white/15 text-[9px] font-semibold text-white">Novo</span>` : ''}
+              </div>
+
+              <!-- Texto Real da Avaliação -->
+              <p class="text-xs text-zinc-200 leading-relaxed">
+                "${displayExcerpt}"
+              </p>
+            </div>
+
+            <div class="mt-3 pt-2.5 border-t border-white/[0.06] flex items-center justify-between">
+              <span class="text-[10px] font-semibold text-harmo-gold">${rev.highlight}</span>
+              ${isLong ? `<button onclick="openReviewModal(${idx})" class="text-[10px] font-bold text-white underline hover:text-harmo-gold">Ler relato completo</button>` : `<span class="text-[10px] text-emerald-400 font-medium">✓ Verificado</span>`}
+            </div>
+          </article>
+        `;
+      }).join('');
+
+      dots.innerHTML = REAL_GOOGLE_REVIEWS.map((_, i) => `
+        <span class="rev-dot h-1.5 rounded-full transition-all ${i === 0 ? 'w-4 bg-harmo-gold' : 'w-1.5 bg-white/20'}"></span>
+      `).join('');
+
+      track.addEventListener('scroll', () => {
+        const activeIdx = Math.round(track.scrollLeft / 298);
+        document.querySelectorAll('.rev-dot').forEach((d, i) => {
+          d.className = `rev-dot h-1.5 rounded-full transition-all ${i === activeIdx ? 'w-4 bg-harmo-gold' : 'w-1.5 bg-white/20'}`;
+        });
+      });
+    }
+
+    function scrollReviews(direction) {
+      const track = document.getElementById('reviewsTrack');
+      track.scrollBy({ left: direction * 304, behavior: 'smooth' });
+    }
+
+    function openReviewModal(idx) {
+      const rev = REAL_GOOGLE_REVIEWS[idx];
+      const av = document.getElementById('modalRevAvatar');
+      av.className = `w-10 h-10 rounded-full flex items-center justify-center font-bold text-sm text-white ${rev.avatarBg}`;
+      av.textContent = rev.initial;
+      document.getElementById('modalRevName').textContent = rev.name;
+      document.getElementById('modalRevMeta').textContent = rev.meta;
+      document.getElementById('modalRevTime').textContent = rev.time + (rev.isNew ? ' • Novo' : '');
+      document.getElementById('modalRevText').textContent = rev.text;
+
+      const modal = document.getElementById('reviewDetailModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeReviewModal() {
+      const modal = document.getElementById('reviewDetailModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    // =========================================================================
+    // 6. SIMULADOR DE TROCA, MODAIS DE CATÁLOGO E PRÉVIA DO WHATSAPP
+    // =========================================================================
+    function selectStorage(val, btn) {
+      selectedTradeCap = val;
+      document.querySelectorAll('.trade-cap-btn').forEach(b => {
+        b.className = 'trade-cap-btn py-1.5 rounded-lg text-[11px] font-medium text-zinc-400';
+      });
+      btn.className = 'trade-cap-btn py-1.5 rounded-lg text-[11px] font-bold bg-white text-black';
+    }
+
+    function selectBattery(val, btn) {
+      selectedTradeBat = val;
+      document.querySelectorAll('.trade-bat-btn').forEach(b => {
+        b.className = 'trade-bat-btn py-1.5 rounded-lg text-[11px] font-medium text-zinc-400';
+      });
+      btn.className = 'trade-bat-btn py-1.5 rounded-lg text-[11px] font-bold bg-white text-black';
+    }
+
+    function submitTradeIn() {
+      const desired = document.getElementById('desiredModel').value;
+      const used = document.getElementById('currentTradePhone').value;
+      const msg = `Olá equipe Harmo Store! 👋\nVim pelo Simulador de Upgrade da Bio (harmostore.com.br/bio) e quero avaliar meu usado na troca:\n\n🎯 Quero pegar: *${desired}*\n📲 Meu usado atual: *${used}*\n💾 Capacidade: *${selectedTradeCap}*\n🔋 Saúde da bateria: *${selectedTradeBat}*`;
+      openWhatsAppPreview(msg);
+    }
+
+    function openCatalog(catKey) {
+      const cat = CATALOG_DATA[catKey];
+      document.getElementById('catModalTag').textContent = cat.tag;
+      document.getElementById('catModalTitle').textContent = cat.title;
+
+      document.getElementById('catModalList').innerHTML = cat.items.map(item => `
+        <div class="rounded-2xl bg-white/[0.04] border border-white/[0.08] p-3.5 flex items-center justify-between gap-3">
+          <div class="text-left">
+            <span class="inline-block text-[9px] font-bold px-2 py-0.5 rounded-full bg-harmo-gold/15 text-harmo-gold mb-1">${item.badge}</span>
+            <h4 class="text-xs font-extrabold text-white">${item.name}</h4>
+            <p class="text-[11px] text-zinc-400 mt-0.5 leading-snug">${item.desc}</p>
+          </div>
+          <button onclick="quoteItem('${item.name.replace(/'/g, "\\'")}')" class="px-3 py-2 rounded-xl bg-white hover:bg-harmo-gold text-black font-extrabold text-[11px] shrink-0 transition">
+            Cotar
+          </button>
+        </div>
+      `).join('');
+
+      const modal = document.getElementById('catalogModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeCatalog() {
+      const modal = document.getElementById('catalogModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function quoteItem(name) {
+      closeCatalog();
+      openWhatsAppPreview(`Olá Harmo Store! 👋\nVi o *${name}* no catálogo da Bio (harmostore.com.br/bio) e gostaria de consultar valores à vista e parcelado!`);
+    }
+
+    function openWhatsAppPreview(text) {
+      document.getElementById('waPreviewText').textContent = text;
+      const modal = document.getElementById('waPreviewModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeWaModal() {
+      const modal = document.getElementById('waPreviewModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function copyFallback(str) {
+      const el = document.createElement('textarea');
+      el.value = str;
+      el.style.position = 'fixed';
+      el.style.opacity = '0';
+      document.body.appendChild(el);
+      el.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(el);
+    }
+
+    function copyBioUrl() {
+      copyFallback('https://harmostore.com.br/bio');
+      notifyToast('Link harmostore.com.br/bio copiado!');
+    }
+
+    function copyWaPreview() {
+      copyFallback(document.getElementById('waPreviewText').textContent);
+      notifyToast('Mensagem copiada com sucesso!');
+    }
+
+    let toastTimeout;
+    function notifyToast(text) {
+      const banner = document.getElementById('toastBanner');
+      document.getElementById('toastMsg').textContent = text;
+      banner.classList.remove('opacity-0', '-translate-y-2');
+      banner.classList.add('opacity-100', 'translate-y-0');
+      clearTimeout(toastTimeout);
+      toastTimeout = setTimeout(() => {
+        banner.classList.remove('opacity-100', 'translate-y-0');
+        banner.classList.add('opacity-0', '-translate-y-2');
+      }, 2600);
+    }
+
+    // Inicialização
+    window.onload = function () {
+      switchGeneration('18promax');
+      renderGoogleReviews();
+      studioRenderLoop();
+    };
+  </script>
+</body>
+</html>
